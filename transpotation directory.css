@@ -1,0 +1,149 @@
+/* Container layout */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left sidebar */
+.left {
+  width: 20%;
+  background-color: #dd2b2b;
+  padding: 20px;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+/* Right main content */
+.right {
+  flex: 1; /* takes remaining space */
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  box-sizing: border-box;
+  min-height: 100vh;
+  background-image: url("transport-director.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Top 20% */
+.top-part {
+  flex: 0 0 20%;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Bottom 80% */
+.bottom-part {
+  flex: 1;
+  overflow-y: auto;
+  padding-top: 20px;
+}
+
+/* Search section */
+.search-section input,
+.search-section select,
+.search-btn {
+  display: block;
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+}
+
+.search-section input:focus,
+.search-section select:focus {
+  border-color: #dd2b2b;
+}
+
+/* Info text */
+.search-msg {
+  margin-top: 10px;
+  color: gray;
+}
+
+/* Navigation links */
+.navigation {
+  margin-top: 20px;
+}
+
+.navigation a {
+  display: block;
+  margin: 5px 0;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.navigation a:hover {
+  text-decoration: underline;
+}
+
+/* Highlight box */
+.highlight {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile list (responsive grid) */
+.profile-list {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Profile card */
+.profile-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons inside card */
+.profile-card button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #dd2b2b;
+  color: #fff;
+  transition: background-color 0.2s ease;
+}
+
+.profile-card button:hover {
+  background-color: #b82020;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  
+  .left {
+    width: 100%;
+  }
+
+  .right {
+    width: 100%;
+    padding: 15px;
+  }
+}
